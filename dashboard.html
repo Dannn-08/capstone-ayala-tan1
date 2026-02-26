@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<body>
+
+<header>
+    <div class="logo">Dashboard</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#">Logout</a>
+    </nav>
+</header>
+
+<div class="dashboard">
+
+    <div class="card">
+        <h3>Total Youth</h3>
+        <p>2,500</p>
+    </div>
+
+    <div class="card">
+        <h3>Male</h3>
+        <p>1,300</p>
+    </div>
+
+    <div class="card">
+        <h3>Female</h3>
+        <p>1,200</p>
+    </div>
+
+</div>
+
+<!-- ✅ ADD CHART SECTION HERE -->
+<div class="chart-container">
+    <h2>Gender Distribution</h2>
+    <canvas id="genderChart"></canvas>
+</div>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

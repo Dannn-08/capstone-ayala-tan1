@@ -1,0 +1,209 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #F4F8FB;
+    color: #2C3E50;
+}
+
+/* HEADER */
+header {
+    background-color: #FFFFFF;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #2C3E50;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #4A90E2;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #4A90E2;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background-color: #357ABD;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* FORM */
+.form-container {
+    width: 400px;
+    margin: 80px auto;
+    background: #FFFFFF;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4A90E2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #357ABD;
+}
+
+/* DASHBOARD */
+.dashboard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 50px;
+}
+
+.card {
+    background: white;
+    width: 200px;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    margin-top: 50px;
+}
+
+/* HERO WITH BACKGROUND IMAGE */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(74,144,226,0.6), rgba(74,144,226,0.6)),
+                url('youth-bg.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* BARANGAY INFO SECTION */
+.barangay-info {
+    padding: 80px 50px;
+    background-color: #F4F8FB;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.info-text {
+    flex: 1;
+}
+
+.info-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* MISSION SECTION */
+.mission {
+    padding: 80px 20px;
+    text-align: center;
+    background: white;
+}
+
+.mission h2 {
+    margin-bottom: 20px;
+}
+
+.mission p {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* BUTTON STYLE */
+.btn {
+    background-color: white;
+    color: #4A90E2;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background-color: #E3F2FD;
+}
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.checkbox-group label {
+    background: #F4F8FB;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
